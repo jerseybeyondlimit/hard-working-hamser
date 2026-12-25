@@ -35,6 +35,8 @@ sh install.sh status
 
 安装位置为 `~/Applications/Hard-working Hamster.app`。在访达中打开应用即可再次启动。Mac 包使用临时签名，未经 Apple 公证。如果系统阻止运行，请保留系统保护设置，确认信任源码后可在仓库内用 `sh install.sh --source` 本机构建。
 
+如果下载时出现 `CERTIFICATE_VERIFY_FAILED`，先按 [Mac 下载证书排查](AI_INSTALL.md#mac-下载证书排查)检查 Python 是否加载了系统根证书。不要关闭 HTTPS 校验。
+
 想让小鼠跟着键鼠动作，右键小鼠选择「允许键鼠联动…」，自行决定是否在「系统设置 → 隐私与安全 → 输入监控」中授权。没有授权也能看自主动画。已开启但没有反应时，见[输入监控排查](#mac-输入监控已打开仍然无法联动)。
 
 ### Windows

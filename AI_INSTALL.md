@@ -28,6 +28,24 @@
 
 安装助手只依赖 Python 3.9+ 标准库，可使用已有的 uv 引导。Windows 的脚本执行受限时可以直接执行 `py -3 -B tools\install.py`，其他参数保持一致。不要调整系统执行策略。安装完成后用 `status` 再次检查。该命令只做离屏自检，不连接键鼠，不改变偏好。
 
+## Mac 下载证书排查
+
+在 macOS 上，如果安装助手使用的是 `python3`，可在首次下载前或遇到 `CERTIFICATE_VERIFY_FAILED` 时执行以下检查。它只读取本机的默认证书配置。
+
+```sh
+python3 -I -c 'import ssl; print(ssl.get_default_verify_paths().cafile, ssl.create_default_context().cert_store_stats()["x509_ca"])'
+```
+
+如果输出为 `None 0`，且没有自定义证书配置或组织指定的信任策略，可仅为本次安装使用 macOS 自带的根证书。下面的命令会保留 HTTPS 和 SHA-256 校验，不会更改系统设置。只安装不启动时，在 `sh install.sh` 后加 `--no-start`。其他已选参数也应保留。
+
+```sh
+test -z "${SSL_CERT_FILE:-}" && test -z "${SSL_CERT_DIR:-}" &&
+test -r /etc/ssl/cert.pem &&
+SSL_CERT_FILE=/etc/ssl/cert.pem sh install.sh
+```
+
+如果已有自定义证书配置、检查条件不满足或仍报错，停下并说明原因。不要跳过 TLS 校验、替换系统证书或改用其他下载源。安装包 SHA-256 不匹配时立即停止，这个步骤只用于排查下载前的证书问题。
+
 ## 脚本如何选包
 
 - 自动识别平台和架构，从 `git remote get-url origin` 或 `--repo` 解析公开 GitHub 仓库。仅识别 `github.com` 的 HTTPS 地址、常见 Git SSH 地址或 `jerseybeyondlimit/hard-working-hamser` 这样的仓库名。
