@@ -1,0 +1,39 @@
+pyobjc-core==13.1 ; sys_platform == 'darwin' \
+    --hash=sha256:0882594c79adee620a30dcb9ef370dcc2d40c43d5039aa44432b2d36b5af00ff \
+    --hash=sha256:1afdf8c1b153c34f21fe1ec55638752bc319e44cc323b56c3ff330e8e2b4b80c \
+    --hash=sha256:46f7e1cbc9280c2ec6affb8d7ff463912c8f19b4718ae94add0f392340180125 \
+    --hash=sha256:91dfc1f50fa16753817eeb6b7fbd5de1290e3ebfe1bbfce677fe914de8365122 \
+    --hash=sha256:b622a421f9a0b8d892dc38209e7ef590d2b4a9661885c7641486c71432df6a50 \
+    --hash=sha256:fd73c9020389c325d2045992134a8d89f8f554b46084c8ff36fe05a54bc9996e
+pyobjc-framework-cocoa==12.2.2 ; sys_platform == 'darwin' \
+    --hash=sha256:600b1723184ca094931330e79355274949965460e23de38628d601b5a967baf9 \
+    --hash=sha256:875f2aad73963faa81a6b36ae674fd494a4658d6d999e1075e0e2aca3d2391df \
+    --hash=sha256:889d7bbd4ba2d4941078bfbbfb882138e51dbead27df006abfe0f2e0d49b5b2e \
+    --hash=sha256:c96c0ef69a71afbbb0e6a7d594b455c5fe47d62e0db376ee7a2b4b828c16ace9 \
+    --hash=sha256:de69c5933750f3a4599ed962eccd92b6a71914c7e4318dacc7895738a8ae60d7 \
+    --hash=sha256:e106f395531e67694376b0f1184612cbeea3ec8b9bf56b55ef41d026171d2a2d
+pyobjc-framework-quartz==12.2.2 ; sys_platform == 'darwin' \
+    --hash=sha256:0ec9751904ef975bf0789d760dc4fadcb400edc4ffe4a736eb54971968babe5c \
+    --hash=sha256:1f7f3d9010e38f03ea1fa266664c10ea349cd7492bd603b403584f49d713dbed \
+    --hash=sha256:63f6f0f3233dcf650aac1374781e78961b0b17b33e3351953bacf8bd0c430593 \
+    --hash=sha256:7f668979d0c7320bf8f7ed6e030da578f93ab0f5dd619b295ec735cd8d5faa34 \
+    --hash=sha256:810f97b210cfd93704d240860286dfd6df09f9f1c52525fc5c2166723aea3f9e \
+    --hash=sha256:ebf8167ca2096cf3a05199decfa517be0df4c56048f49cf132bd6b1a6ab9c086
+pyside6-essentials==6.11.3 ; sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32' \
+    --hash=sha256:b7d77901d5fb413e96788cb15c56177cbbad0ff12605c716abdc79eabe4ba859 \
+    --hash=sha256:c6a5c3b58bf55aef6e09a7de690ff6133335014ab81a7f22f56363ea08e8f6a3 \
+    --hash=sha256:ca3a6dc165d66d714f443f22cb8631be8d3c5d0c27d0a104d394ee662f1f853a \
+    --hash=sha256:e153290e03ef5bae4b29c584db0193e14d291a21c32030f6953fe98879b3202c \
+    --hash=sha256:ea61687d2c27f8cc7a851c259481be1001dbffa3bebacea4491d9905e7a5d0cf
+python-xlib==0.33 ; sys_platform == 'linux' \
+    --hash=sha256:55af7906a2c75ce6cb280a584776080602444f75815a7aff4d287bb2d7018b32 \
+    --hash=sha256:c3534038d42e0df2f1392a1b30a15a4ff5fdc2b86cfa94f072bf11b10a164398
+shiboken6==6.11.3 ; sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32' \
+    --hash=sha256:01d172ec9599fed315aec025b1424ff945ae5358f87588a848797616a18de6e7 \
+    --hash=sha256:1d38919492d08417b7579ad077bc81110d05183d21eb21d66316bc556140a8a3 \
+    --hash=sha256:28c826799dba54bbea95417130127b70e05ddcb0190f4d28e9da8fc8808bdc1b \
+    --hash=sha256:9287279112201e18a7820d29ce9dc4ceca4148c681f4189aff6f4cea652d43af \
+    --hash=sha256:e601c957011345c741b88f661a12486f478db881d6777bdf37e3dc7a8d3387c6
+six==1.17.0 ; sys_platform == 'linux' \
+    --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274 \
+    --hash=sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81

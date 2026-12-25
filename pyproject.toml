@@ -1,0 +1,44 @@
+[project]
+name = "hard-working-hamster"
+version = "0.3.1"
+description = "Hard-working Hamster · a tiny illustrated desktop companion"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "PySide6-Essentials>=6.9.2,<6.12",
+  "pyobjc-framework-Cocoa>=12.2.2,<13 ; sys_platform == 'darwin'",
+  "pyobjc-framework-Quartz>=12.2.2,<13 ; sys_platform == 'darwin'",
+  "python-xlib==0.33 ; sys_platform == 'linux'",
+]
+
+[project.gui-scripts]
+hard-working-hamster = "desk_rat.app:main"
+
+[dependency-groups]
+build = ["pyinstaller>=6.16,<7"]
+dev = ["pytest>=8.3,<10", "ruff>=0.12", "pillow>=11,<14"]
+
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/desk_rat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tools"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 108
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "I", "RUF100"]
+
+[tool.uv]
+environments = [
+  "sys_platform == 'darwin'",
+  "sys_platform == 'linux'",
+  "sys_platform == 'win32'",
+]
