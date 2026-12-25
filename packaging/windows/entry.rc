@@ -1,0 +1,26 @@
+1 ICON "hard-working-hamster.ico"
+1 24 "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION @FILE_VERSION@
+PRODUCTVERSION @FILE_VERSION@
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "@APP_NAME@\0"
+      VALUE "FileVersion", "@VERSION@\0"
+      VALUE "OriginalFilename", "@APP_NAME@.exe\0"
+      VALUE "ProductName", "@APP_NAME@\0"
+      VALUE "ProductVersion", "@VERSION@\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END
+
